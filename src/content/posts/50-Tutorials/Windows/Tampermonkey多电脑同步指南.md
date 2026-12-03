@@ -53,7 +53,7 @@ draft: false
 
 1. OneDrive
 2. Google Drive
-3. WebDAV
+3. WebDAV（没有现成服务时可用 [[OpenList 自建 WebDAV 同步服务教程]] 自建）
 4. 浏览器同步
 
 > [!warning] 不推荐优先使用浏览器同步

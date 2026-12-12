@@ -1,6 +1,6 @@
 ---
 title: 系统与效率工具导航
-updated: 2026-10-09T00:00:00.000Z
+updated: 2026-12-12T00:00:00.000Z
 tags:
   - Windows
   - 密码管理
@@ -25,6 +25,7 @@ draft: false
 - [[KeePass密码管理]]：KeePass 安装、安全配置、自动输入与插件实践
 - [[KeePassXC 推荐配置与使用指南]]：KeePassXC 配置、浏览器集成、TOTP/Passkey 与 SSH Agent
 - [[Tampermonkey多电脑同步指南]]：多台电脑间同步用户脚本、备份与冲突处理
+- [[Proxifier 使用 GitHub Secret Gist 多电脑自动同步配置教程]]：用 Secret Gist 与 Proxifier 自动更新实现多电脑配置同步
 
 ## 进阶：用密码管理器管理 SSH 密钥
 
